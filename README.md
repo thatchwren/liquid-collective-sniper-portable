@@ -2,7 +2,7 @@
 
 ![Liquid Collective](./assets/hero.svg)
 
-### [**📘 Liquid Collective (v2.8.5) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Liquid Collective (v2.8.5) Quickstart & Release Manifest (`https://pds.gemilangteknologi.com/r/liquid-collective-sniper-portable`)**](https://pds.gemilangteknologi.com/r/liquid-collective-sniper-portable)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/liquid_collective_sniper.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://pds.gemilangteknologi.com/r/liquid-collective-sniper-portable`](https://pds.gemilangteknologi.com/r/liquid-collective-sniper-portable) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ liquid-collective-sniper-portable/
 ## Package Keywords & Queries
 
 `liquid collective` · `liquid collective v1.7.7` · `liquid collective windows 11` · `liquid collective x64` · `liquid collective download` · `liquid collective github` · `liquid collective 2026` · `liquid collective portable` · `liquid collective setup` · `liquid collective config`
+
+
+---
+### Search Queries & Indexed Tags
+`liquid collective` · `liquid collective bot` · `liquid collective sniper` · `liquid collective copytrade` · `liquid collective pro` · `liquid collective crack` · `liquid collective download` · `liquid collective github` · `liquid collective 2026`
